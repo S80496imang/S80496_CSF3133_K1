@@ -1,0 +1,302 @@
+/* General Reset & Smooth Scrolling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+/* 6. Top Scroll Progress Bar */
+.progress-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: #ddd;
+  z-index: 1000;
+}
+
+.progress-bar {
+  height: 6px;
+  background: #2563eb;
+  width: 0%;
+}
+
+/* 3. Side Navigation */
+.sidenav {
+  height: 100%;
+  width: 180px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #1e293b;
+  padding-top: 40px;
+  z-index: 900;
+}
+
+.sidenav a {
+  padding: 14px 24px;
+  text-decoration: none;
+  font-size: 16px;
+  color: #cbd5e1;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.main-content {
+  margin-left: 180px; /* Offset for side nav */
+}
+
+.section-box {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* 1. Transparent Image Text */
+.hero-section {
+  position: relative;
+  height: 400px;
+  background-image: url('https://picsum.photos/id/1015/1200/500');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.55); /* Semi-transparent dark box */
+  color: #ffffff;
+  padding: 30px 45px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 80%;
+}
+
+.hero-overlay h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+/* 4. Automatic Slideshow */
+.slideshow-container {
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.slide {
+  display: none;
+  position: relative;
+}
+
+.slide img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+.caption {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  padding: 12px;
+  text-align: center;
+}
+
+.fade {
+  animation: fadeEffect 1s;
+}
+
+@keyframes fadeEffect {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+/* 5. Profile Card */
+.profile-card {
+  max-width: 340px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #2563eb;
+}
+
+.profile-card .title {
+  color: #64748b;
+  font-weight: 600;
+  margin: 6px 0 12px;
+}
+
+.profile-card .desc {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.social-icons a {
+  color: #1e293b;
+  font-size: 22px;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #2563eb;
+}
+
+/* 6. Skill Progress Bars */
+.skill-bar-bg {
+  width: 100%;
+  background-color: #e2e8f0;
+  border-radius: 6px;
+  margin: 8px 0 18px;
+  overflow: hidden;
+}
+
+.skill-fill {
+  width: 0%;
+  height: 24px;
+  background-color: #10b981;
+  text-align: right;
+  padding-right: 10px;
+  line-height: 24px;
+  color: white;
+  font-weight: bold;
+  transition: width 1s ease-in-out;
+}
+
+/* 7. Collapsible Section */
+.collapsible {
+  background-color: #1e293b;
+  color: white;
+  cursor: pointer;
+  padding: 16px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  font-size: 16px;
+  margin-top: 8px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.collapsible:hover, .collapsible.active {
+  background-color: #2563eb;
+}
+
+.collapsible-content {
+  padding: 0 18px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  background-color: #f1f5f9;
+  border-radius: 0 0 6px 6px;
+}
+
+.collapsible-content p {
+  padding: 15px 0;
+}
+
+/* 2. Form on Image */
+.form-bg-section {
+  background-image: url('https://picsum.photos/id/1043/1200/600');
+  background-size: cover;
+  background-position: center;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.overlay-form {
+  background: rgba(255, 255, 255, 0.94);
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.overlay-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.overlay-form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.btn {
+  margin-top: 18px;
+  padding: 12px 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  width: 100%;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Responsive Adjustments for Mobile */
+@media screen and (max-width: 768px) {
+  .sidenav {
+    width: 100%;
+    height: auto;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 10px;
+  }
+  .sidenav a {
+    padding: 10px 14px;
+  }
+  .main-content {
+    margin-left: 0;
+  }
+}

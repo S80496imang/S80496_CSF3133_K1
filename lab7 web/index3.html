@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 7 - Personal Portfolio</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for Profile Card Social Media Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- 6. PROGRESS BAR (Scroll / Page Progress at top) -->
+  <div class="progress-container">
+    <div class="progress-bar" id="scrollProgress"></div>
+  </div>
+
+  <!-- 3. SIDE NAVIGATION -->
+  <nav class="sidenav">
+    <a href="#hero">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#profile">Profile</a>
+    <a href="#skills">Skills</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Join</a>
+  </nav>
+
+  <main class="main-content">
+
+    <!-- 1. TRANSPARENT IMAGE TEXT (Hero Section) -->
+    <section id="hero" class="hero-section">
+      <div class="hero-overlay">
+        <h1>Designing Clean Digital Experiences</h1>
+        <p>Front-End Web Developer &amp; UI/UX Enthusiast</p>
+      </div>
+    </section>
+
+    <!-- 4. AUTOMATIC SLIDESHOW -->
+    <section id="gallery" class="section-box">
+      <h2>Featured Projects</h2>
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img src="https://picsum.photos/id/180/900/400" alt="Web Workspace">
+          <div class="caption">Project 1: Responsive E-Commerce Dashboard</div>
+        </div>
+        <div class="slide fade">
+          <img src="https://picsum.photos/id/1/900/400" alt="Coding Setup">
+          <div class="caption">Project 2: Interactive Task Manager App</div>
+        </div>
+        <div class="slide fade">
+          <img src="https://picsum.photos/id/48/900/400" alt="Design System">
+          <div class="caption">Project 3: Minimalist Travel Blog</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROFILE CARD -->
+    <section id="profile" class="section-box">
+      <h2>About Me</h2>
+      <div class="profile-card">
+        <img src="https://picsum.photos/id/64/200/200" alt="Profile Picture" class="profile-img">
+        <h3>Alex Tan</h3>
+        <p class="title">Computer Science Student</p>
+        <p class="desc">Passionate about crafting accessible, responsive, and interactive web interfaces using HTML, CSS, and JavaScript.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROGRESS BAR (Interactive Skill Levels) -->
+    <section id="skills" class="section-box">
+      <h2>Technical Skill Progress</h2>
+      <p>HTML &amp; CSS</p>
+      <div class="skill-bar-bg">
+        <div class="skill-fill" data-target="90%">0%</div>
+      </div>
+      <p>JavaScript</p>
+      <div class="skill-bar-bg">
+        <div class="skill-fill" data-target="75%">0%</div>
+      </div>
+      <button id="animateSkillsBtn" class="btn">Animate Skill Levels</button>
+    </section>
+
+    <!-- 7. COLLAPSIBLE SECTION -->
+    <section id="faq" class="section-box">
+      <h2>Frequently Asked Questions</h2>
+
+      <button class="collapsible">What technologies do you specialize in?</button>
+      <div class="collapsible-content">
+        <p><i class="fas fa-code"></i> Semantic HTML5, modern CSS Grid/Flexbox, and vanilla JavaScript for DOM manipulation.</p>
+      </div>
+
+      <button class="collapsible">Are you available for freelance projects?</button>
+      <div class="collapsible-content">
+        <p><i class="fas fa-briefcase"></i> Yes! Feel free to sign up below to collaborate on front-end prototypes or landing pages.</p>
+      </div>
+    </section>
+
+    <!-- 2. FORM ON IMAGE -->
+    <section id="contact" class="form-bg-section">
+      <form class="overlay-form" id="signupForm">
+        <h2>Member Sign Up</h2>
+        <label for="username">Full Name</label>
+        <input type="text" id="username" placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Create a password" required>
+
+        <button type="submit" class="btn">Create Account</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
