@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+  <!-- Fixed Left Side Navigation -->
+  <nav class="sidenav" aria-label="Main Navigation">
+    <h2 class="nav-logo">KampusFit</h2>
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main Content Wrapper (prevents overlap with fixed sidenav) -->
+  <main class="main-content">
+
+    <!-- Banner with Transparent Text Overlay -->
+    <header class="hero-banner">
+      <img src="fit_banner.jpg" alt="Students exercising at KampusFit">
+      <div class="hero-overlay">
+        <h1>KampusFit Student Club</h1>
+        <p>Train Stronger Together — Fitness, Endurance &amp; Wellness on Campus</p>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="content-section">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit is UMT's student-led fitness and wellness community. Whether you are a complete
+        beginner or preparing for inter-varsity athletics, we organize weekly HIIT sessions,
+        strength conditioning, and campus fun runs open to all skill levels.
+      </p>
+    </section>
+
+    <!-- Coach Profile Card Section -->
+    <section id="coach" class="content-section">
+      <h2>Meet Your Coach</h2>
+      <div class="profile-card">
+        <img src="coach.jpeg" alt="Coach Ceo Batu"  class="coach-avatar">
+        <h3>Coach Ceo Batu</h3>
+        <p class="coach-title">Certified Strength &amp; Conditioning Specialist</p>
+        <p class="coach-desc">
+          With 6 years of collegiate athletic coaching experience, Coach Daniel focuses on
+          injury-free functional strength and sustainable student fitness routines.
+        </p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+        </div>
+        <a href="#join" class="contact-btn">Contact</a>
+      </div>
+    </section>
+
+    <!-- Join Section with Form on Image & Live Progress Bar -->
+    <section id="join" class="join-bg">
+      <div class="form-wrapper">
+        <h2>Join KampusFit Today</h2>
+
+        <!-- Live Completion Progress Bar -->
+        <div class="progress-container">
+          <div class="progress-bar" id="form-progress">0%</div>
+        </div>
+        <p id="ready-message" class="ready-msg"></p>
+
+        <!-- Membership Sign-Up Form -->
+        <form id="membership-form">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" class="track-field" placeholder="e.g., Aina Sofea" required>
+
+          <label for="email">E-mail Address</label>
+          <input type="email" id="email" name="email" class="track-field" placeholder="e.g., s12345@ocean.umt.edu.my" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" class="track-field" placeholder="e.g., 012-3456789" required>
+
+          <label for="activity">Preferred Activity</label>
+          <select id="activity" name="activity" class="track-field" required>
+            <option value="">-- Select an activity --</option>
+            <option value="hiit">HIIT &amp; Cardio</option>
+            <option value="strength">Strength Training</option>
+            <option value="running">Campus Running Club</option>
+            <option value="yoga">Mobility &amp; Yoga</option>
+          </select>
+
+          <button type="submit" class="submit-btn">Submit Membership</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- External JavaScript -->
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
