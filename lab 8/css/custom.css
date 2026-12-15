@@ -1,0 +1,49 @@
+/* FutureTech Solutions custom theme overrides */
+:root {
+  --ft-navy: #0b1f3a;
+  --ft-slate: #132f54;
+  --ft-accent: #0ea5e9;
+  --ft-accent-hover: #0284c7;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.bg-ft-dark {
+  background-color: var(--ft-navy);
+}
+
+.bg-ft-card {
+  background-color: var(--ft-slate);
+}
+
+.ft-hero {
+  background: linear-gradient(135deg, var(--ft-navy) 0%, var(--ft-slate) 100%);
+}
+
+.ft-logo-badge {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background-color: var(--ft-accent);
+  color: #ffffff;
+  font-size: 0.9rem;
+}
+
+.btn-ft-accent {
+  background-color: var(--ft-accent);
+  border-color: var(--ft-accent);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-ft-accent:hover,
+.btn-ft-accent:focus {
+  background-color: var(--ft-accent-hover);
+  border-color: var(--ft-accent-hover);
+  color: #ffffff;
+}

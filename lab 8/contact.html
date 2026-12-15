@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutureTech Solutions | Contact Us</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/custom.css" />
+</head>
+<body>
+  <!-- Navigasi Utama -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-ft-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+        <span class="ft-logo-badge me-2">FT</span>
+        FutureTech Solutions
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="ft-page-header text-white">
+    <div class="container">
+      <h1 class="fw-bold mb-2">Contact FutureTech Solutions</h1>
+      <p class="lead text-light opacity-75 mb-0">
+        Tell us about your IT goals or request a consulting session.
+      </p>
+    </div>
+  </header>
+
+  <!-- Contact Form & Info -->
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <div class="card border-0 shadow-sm">
+            <div class="card-body p-4 p-md-5">
+              <h2 class="h4 fw-bold mb-4">Customer Inquiry Form</h2>
+              <form id="inquiryForm" novalidate>
+                <div class="mb-3">
+                  <label for="clientName" class="form-label">Full Name *</label>
+                  <input type="text" class="form-control" id="clientName" required />
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="clientEmail" class="form-label">Email Address *</label>
+                  <input type="email" class="form-control" id="clientEmail" required />
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="companyName" class="form-label">Company / Organization</label>
+                  <input type="text" class="form-control" id="companyName" />
+                </div>
+
+                <div class="mb-3">
+                  <label for="serviceSelect" class="form-label">Service Needed *</label>
+                  <select class="form-select" id="serviceSelect" required>
+                    <option value="" selected disabled>Choose a consulting service...</option>
+                    <option value="Cloud Migration & Optimization">Cloud Migration &amp; Optimization</option>
+                    <option value="Security Audit & Hardening">Security Audit &amp; Hardening</option>
+                    <option value="Digital Transformation Roadmap">Digital Transformation Roadmap</option>
+                    <option value="Hybrid Network & Remote Access">Hybrid Network &amp; Remote Access</option>
+                    <option value="Business Continuity & Backup">Business Continuity &amp; Backup</option>
+                    <option value="Virtual CTO / IT Advisory">Virtual CTO / IT Advisory</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a service.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="clientMessage" class="form-label">Project Details / Message *</label>
+                  <textarea class="form-control" id="clientMessage" rows="4" required></textarea>
+                  <div class="invalid-feedback">Please share a brief description of your inquiry.</div>
+                </div>
+
+                <button type="submit" class="btn btn-ft-accent btn-lg">Send Inquiry</button>
+                <div id="formFeedback" class="alert d-none" role="alert"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="card border-0 shadow-sm bg-ft-dark text-white h-100">
+            <div class="card-body p-4 p-md-5">
+              <h2 class="h4 fw-bold mb-3">Direct Contact Details</h2>
+              <p class="text-light opacity-75">
+                Reach out to our consulting desk for project scoping, proposals, or general inquiries.
+              </p>
+              <hr class="border-secondary" />
+              <div class="vstack gap-3">
+                <div>
+                  <span class="d-block small text-info fw-semibold">Email</span>
+                  <span>hello@futuretechsolutions.example</span>
+                </div>
+                <div>
+                  <span class="d-block small text-info fw-semibold">Phone</span>
+                  <span>+60 9-668 4200</span>
+                </div>
+                <div>
+                  <span class="d-block small text-info fw-semibold">Office Hours</span>
+                  <span>Monday – Friday, 9:00 AM – 5:30 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-ft-dark text-white py-4">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <small>&copy; 2026 FutureTech Solutions. All rights reserved.</small>
+      <small class="text-secondary">CSF3133 Lab Exercise 8</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
