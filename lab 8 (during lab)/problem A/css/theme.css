@@ -1,0 +1,115 @@
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  color: var(--bs-body-color);
+  font-family: var(--bs-body-font-family);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.resort-nav,
+.resort-footer {
+  background-color: var(--brand-dark);
+}
+
+.sand-section {
+  background-color: var(--brand-sand);
+}
+
+.section-heading {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.5rem;
+}
+
+.section-heading::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin-top: 0.45rem;
+  background-color: var(--brand-accent);
+}
+
+.section-heading-center::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1A2429;
+  font-weight: 600;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #E0A232;
+  border-color: #E0A232;
+  color: #1A2429;
+}
+
+.hero-slide {
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(rgba(11, 60, 73, 0.65), rgba(14, 116, 144, 0.65)),
+    linear-gradient(120deg, #0B3C49, #0E7490);
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(rgba(11, 60, 73, 0.7), rgba(19, 78, 74, 0.7)),
+    linear-gradient(120deg, #134E4A, #0E7490);
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(rgba(11, 60, 73, 0.72), rgba(34, 51, 59, 0.72)),
+    linear-gradient(120deg, #0B3C49, #22333B);
+}
+
+.hero-content h1,
+.hero-content h2,
+.hero-content p {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.about-graphic {
+  width: 100%;
+  height: auto;
+}
+
+.room-thumb {
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-thumb-1 {
+  background-image: linear-gradient(135deg, #56B4D3, #0E7490);
+}
+
+.room-thumb-2 {
+  background-image: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.room-thumb-3 {
+  background-image: linear-gradient(135deg, #B8D8E3, #0B3C49);
+}
